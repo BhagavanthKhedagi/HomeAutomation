@@ -1,0 +1,6 @@
+- ESP32 Dev Board
+- 4-Channel Relay
+- 4 Push Buttons
+- Jumper Wires
+- Blynk IoT App
+- Wokwi Simulator
